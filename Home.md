@@ -1,6 +1,6 @@
 Conversation on Crypto Currency with Dana and Bruce Date 11/27/2018
 
-## Our Mission:
+## Our Mission: Tool use for financial transaction
 * The ability to Ethereum is a Block chain technology - has smart contracts and security
 * Regardless of Technology platform - Find people who's willing to trade local currency for crypto
 * Challenge is Converting to Local Currency - Business to Business angle, Another is to have an insider who will be will to transfer or liquidate local currency to people who are cashing out (Temporary Holding Zone)
@@ -17,7 +17,12 @@ Conversation on Crypto Currency with Dana and Bruce Date 11/27/2018
 * Get investors - to pull liquid cash together
 * Making sure you are not building any international laws, relationship with the investors
 * Our investor - will want a token (receipt for their investment)- they are unique and smart contracts. 
-* Investors can buy token and we will talk about timeline and other parameters with the smart contracts, we will ensure that the token will represent their investments.
+* Investors can buy token and we will talk about timeline and other parameters with the smart contracts, we will ensure that the token will represent their investments, Highly Secure, Place holder for Investments.
+
+## Value -
+* Don't be concern about that it increase in value - the true value is the problem it solves. The coin is an internal book keeping measure.
+* The market value is irrelevant - it's a distraction.
+* Profit is made by charging fee for each transaction. Copy existing business model.
 
 
 
