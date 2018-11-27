@@ -1,4 +1,4 @@
-Conversation on Crypto Currency with Dana and Bruce Date 11/27/2018
+Conversation on PanCoin - Block Chain with Dana and Bruce Date 11/27/2018
 
 ## Our Mission: Tool use for financial transaction
 * The ability to Ethereum is a Block chain technology - has smart contracts and security
@@ -9,7 +9,6 @@ Conversation on Crypto Currency with Dana and Bruce Date 11/27/2018
 
 1. Have liquid funds in the country where you want to perform the transaction.
 2. Add value to your currency - a. Money transfer (Wester union), b. Initial Investment by Brother and Friends c. Easy way to transfer between country. 
-
 
 ## Advise -
 * Don't try to innovate too hard - use ideas which are already being used.
@@ -24,9 +23,25 @@ Conversation on Crypto Currency with Dana and Bruce Date 11/27/2018
 * The market value is irrelevant - it's a distraction.
 * Profit is made by charging fee for each transaction. Copy existing business model.
 
+## Marketing
+* Focus on how you can market the currency
+* Follow other footsteps and once you are stable - before you innovate.
+* Calling cards - transition with international phone plans, convert into calling cards/minutes with local company
+* International business - calling cards, money transfers, farming seeds contracts.
+
+## Creating Token
+* We are not build our own currency - we are building tokens on the Ethereum block chain.
+* Cost small amount of ETH to pay for Ethereum smart contract - ETH(GAS) - is a distributor server with multiple smart node P2P contracts. Best to Pay right now with ETH and focus on growth.
+* Business expansion - is the only time to start Mining or creating your own server. 
+* Focus on business model -
 
 
+## Good Idea
+* Market is not saturated
+* Improve a stable business model with new technology
+* Lots of Moving parts - requires lots of heavy lift
 
 
-
-
+## Dana Impression -
+* We have can use our smart contracts as the honor system
+* Transfer token between individual 
